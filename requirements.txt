@@ -1,0 +1,8 @@
+streamlit
+pytesseract
+pdf2image
+pillow
+chromadb
+sentence-transformers
+requests
+torchvision

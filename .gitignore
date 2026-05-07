@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local virtual environments
+chat/
+.venv/
+venv/
+env/
+
+# Local generated vector database
+db/chroma_store/
+
+# Local editor settings
+.vscode/
+
+# Local secrets
+.env
+.env.*
